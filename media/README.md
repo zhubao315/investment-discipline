@@ -1,11 +1,10 @@
 # Product landing video
 
-This 12-second 16:9 MP4 was authored as an OpenMotion / HyperFrames HTML project and rendered locally.
-It follows the ZHUBAO Midnight Signal identity: dark canvas, direction colour, monospace labels,
-three scenes (identity → method → proof) with GSAP timelines.
+A 35-second 16:9 MP4 authored as an OpenMotion / HyperFrames HTML project and rendered locally.
+The story is built from this repository's own README and source facts: problem, method,
+governance/evidence, boundaries, and proof. Five scenes, 1280x720, 24 fps, H.264.
 
-- Codec: H.264, 1280x720, 24 fps
-- Source project: generated with OpenMotion (HTML + GSAP, no external media)
-- Regenerate: see `/oc/docs/quality/openmotion-videos.md`
+Visual identity: ZHUBAO Midnight Signal - dark canvas, direction colour, monospace labels,
+project-specific diagram motif, GSAP timelines. No AI voiceover or music; no external assets.
 
-The video is a static deliverable; it is not loaded by the landing page.
+Regeneration record: `/oc/docs/quality/openmotion-videos.md`
